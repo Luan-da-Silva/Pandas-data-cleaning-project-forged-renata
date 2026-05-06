@@ -1,0 +1,18 @@
+# Dependências do projeto — derivadas dos imports efetivos nos notebooks.
+# Cada entrada inclui comentário de origem conforme CLAUDE.md Regra 7.
+# Versões fixadas em == conforme CLAUDE.md Regra 8.
+# Gerado a partir de: docs/tokenizer-reverse-engineering.md (seção Dependências Externas)
+
+# origem: notebooks/tokenizer/pandas_data_cleaning_exercise.ipynb
+# [default — not in brief] versão não especificada no notebook; instalada versão mais recente
+# compatível com Python 3.11 disponível em 2026-05-06
+pandas==3.0.2
+
+# origem: notebooks/tokenizer/pandas_data_cleaning_exercise.ipynb
+# [default — not in brief] versão não especificada no notebook; importado como `import numpy as np`
+# (usado internamente pelo pandas; declarado explicitamente pois aparece no import do notebook)
+numpy==2.4.4
+
+# origem: notebooks/tokenizer/pandas_data_cleaning_exercise.ipynb
+# [default — not in brief] versão não especificada no notebook; usado para gráfico de validação
+matplotlib==3.10.9
