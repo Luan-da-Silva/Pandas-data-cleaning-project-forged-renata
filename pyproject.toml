@@ -1,0 +1,7 @@
+# Minimal project configuration.
+# Created to resolve pydocstyle D203/D211 and D212/D213 convention conflicts
+# (technical need: without a convention declaration, both conflicting rules are
+# enabled simultaneously, making any class docstring fail one of them).
+
+[tool.pydocstyle]
+convention = "pep257"
